@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Image from "next/image";
-import { ArrowRight, Clock3, IndianRupee } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import type { Course } from "@/constants/courses";
 import Button from "@/components/common/Button";
 
@@ -101,10 +101,6 @@ export default function CourseCatalog({ courses }: { courses: Course[] }) {
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="text-xl font-extrabold leading-snug text-brand-navy">{course.title}</h3>
                 <p className="mt-3 flex-1 text-sm leading-6 text-brand-textSecondary">{course.description}</p>
-                <div className="mt-5 grid gap-3 rounded-2xl bg-brand-bg p-4 text-sm sm:grid-cols-2">
-                  <div className="flex items-start gap-2 text-brand-textSecondary"><Clock3 className="mt-0.5 h-4 w-4 shrink-0 text-brand-orange" aria-hidden="true" /><span><strong className="block text-xs uppercase tracking-wide text-brand-navy">Duration</strong>{course.duration}</span></div>
-                  <div className="flex items-start gap-2 text-brand-textSecondary"><IndianRupee className="mt-0.5 h-4 w-4 shrink-0 text-brand-orange" aria-hidden="true" /><span><strong className="block text-xs uppercase tracking-wide text-brand-navy">TN pay reference*</strong><span className="block font-semibold text-brand-navy">{course.salaryEstimate}</span><a className="mt-1 inline-block text-xs font-semibold text-brand-orange underline underline-offset-2" href={course.salarySourceUrl} target="_blank" rel="noreferrer">{course.salarySourceRole} source ↗</a></span></div>
-                </div>
                 <div className="mt-5 flex flex-wrap gap-3 border-t border-slate-100 pt-5">
                   <Button href={`/programs/${course.id}`} variant="outline" size="sm" className="gap-2">Course details <ArrowRight className="h-4 w-4" aria-hidden="true" /></Button>
                   <Button href="/contact" variant="primary" size="sm">Enquire now</Button>

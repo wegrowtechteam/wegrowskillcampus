@@ -65,7 +65,6 @@ export default function ProgramsPage() {
             <h2 className="text-xl font-extrabold text-brand-navy sm:text-2xl">Need help choosing a course?</h2>
             <p className="mx-auto mb-6 mt-2 max-w-2xl text-sm leading-6 text-brand-textSecondary">Talk with our team about your goals, course content, current batch schedule, and available training modes.</p>
             <Button href="/contact" variant="primary">Speak with a course advisor</Button>
-            <p className="mt-5 text-xs leading-5 text-brand-textSecondary">*Indicative monthly pay references for comparable early-career roles in Tamil Nadu, checked 13 October 2026. Figures are rounded from public salary data; sources have different update dates and sample sizes, and some are not limited to freshers. Cybersecurity uses a Chennai vacancy estimate. Actual offers vary by skills, experience, employer, and location. Course completion does not guarantee a job or salary.</p>
           </div>
         </div>
       </Container>
